@@ -1,0 +1,30 @@
+[
+  {
+    "time": "2026-12-21 21:55:00",
+    "type": "trend",
+    "claim": "sideways",
+    "price": 44839.4,
+    "checked": false
+  },
+  {
+    "time": "2026-12-21 21:55:00",
+    "type": "structure",
+    "claim": "higher highs and higher lows",
+    "price": 44839.4,
+    "checked": false
+  },
+  {
+    "time": "2026-12-21 21:55:00",
+    "type": "resistance",
+    "claim": 44850.0,
+    "price": 44839.4,
+    "checked": false
+  },
+  {
+    "time": "2026-12-21 21:55:00",
+    "type": "support",
+    "claim": 44707.5,
+    "price": 44839.4,
+    "checked": false
+  }
+]
