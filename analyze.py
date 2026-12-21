@@ -1,4 +1,5 @@
 import json
+import os
 import pandas as pd
 from fetch_data import get_candles
 
@@ -17,7 +18,7 @@ def find_swings(df, n=3):
 def write_notes(df):
     notes = []
     highs, lows = find_swings(df)
-    price = df["close"].iloc[-1]
+    price = float(df["close"].iloc[-1])
     now = str(df["time"].iloc[-1])
 
     ema_fast = df["close"].ewm(span=20).mean().iloc[-1]
@@ -45,8 +46,8 @@ def write_notes(df):
             "time": now, "type": "structure", "claim": structure, "price": price,
         })
 
-    recent_highs = [df["high"].iloc[i] for i in highs[-5:]]
-    recent_lows = [df["low"].iloc[i] for i in lows[-5:]]
+    recent_highs = [float(df["high"].iloc[i]) for i in highs[-5:]]
+    recent_lows = [float(df["low"].iloc[i]) for i in lows[-5:]]
     above = [h for h in recent_highs if h > price]
     below = [l for l in recent_lows if l < price]
     if above:
@@ -60,10 +61,25 @@ def write_notes(df):
     return notes
 
 
+def save_notes(notes, path="notes_history.json"):
+    history = []
+    if os.path.exists(path):
+        with open(path) as f:
+            history = json.load(f)
+    seen = {(n["time"], n["type"]) for n in history}
+    for n in notes:
+        if (n["time"], n["type"]) not in seen:
+            n["checked"] = False
+            history.append(n)
+    with open(path, "w") as f:
+        json.dump(history, f, indent=2)
+    return len(history)
+
+
 if __name__ == "__main__":
     df = get_candles()
     notes = write_notes(df)
     for n in notes:
         print(n)
-    with open("latest_notes.json", "w") as f:
-        json.dump(notes, f, indent=2, default=str)
+    total = save_notes(notes)
+    print("Notes in history:", total)
