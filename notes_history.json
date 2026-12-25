@@ -426,5 +426,26 @@
     "claim": 48424.0,
     "price": 48438.7,
     "checked": false
+  },
+  {
+    "time": "2026-12-25 01:50:00",
+    "type": "trend",
+    "claim": "up",
+    "price": 49571.8,
+    "checked": false
+  },
+  {
+    "time": "2026-12-25 01:50:00",
+    "type": "structure",
+    "claim": "higher highs and higher lows",
+    "price": 49571.8,
+    "checked": false
+  },
+  {
+    "time": "2026-12-25 01:50:00",
+    "type": "support",
+    "claim": 49254.1,
+    "price": 49571.8,
+    "checked": false
   }
 ]
