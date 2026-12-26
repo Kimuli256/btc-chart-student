@@ -646,5 +646,33 @@
     "price": 49343.3,
     "checked": true,
     "result": "right"
+  },
+  {
+    "time": "2026-12-26 19:05:00",
+    "type": "trend",
+    "claim": "sideways",
+    "price": 49360.5,
+    "checked": false
+  },
+  {
+    "time": "2026-12-26 19:05:00",
+    "type": "structure",
+    "claim": "higher highs and higher lows",
+    "price": 49360.5,
+    "checked": false
+  },
+  {
+    "time": "2026-12-26 19:05:00",
+    "type": "resistance",
+    "claim": 49392.1,
+    "price": 49360.5,
+    "checked": false
+  },
+  {
+    "time": "2026-12-26 19:05:00",
+    "type": "support",
+    "claim": 49310.2,
+    "price": 49360.5,
+    "checked": false
   }
 ]
