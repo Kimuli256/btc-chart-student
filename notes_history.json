@@ -716,27 +716,31 @@
     "type": "trend",
     "claim": "down",
     "price": 49131.1,
-    "checked": false
+    "checked": true,
+    "result": "wrong"
   },
   {
     "time": "2026-12-27 02:20:00",
     "type": "structure",
     "claim": "mixed",
     "price": 49131.1,
-    "checked": false
+    "checked": true,
+    "result": "skip"
   },
   {
     "time": "2026-12-27 02:20:00",
     "type": "resistance",
     "claim": 49299.9,
     "price": 49131.1,
-    "checked": false
+    "checked": true,
+    "result": "right"
   },
   {
     "time": "2026-12-27 02:20:00",
     "type": "support",
     "claim": 49130.3,
     "price": 49131.1,
-    "checked": false
+    "checked": true,
+    "result": "right"
   }
 ]
