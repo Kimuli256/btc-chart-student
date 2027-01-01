@@ -1310,5 +1310,33 @@
     "price": 49162.1,
     "checked": true,
     "result": "right"
+  },
+  {
+    "time": "2027-01-01 09:25:00",
+    "type": "trend",
+    "claim": "up",
+    "price": 49460.4,
+    "checked": false
+  },
+  {
+    "time": "2027-01-01 09:25:00",
+    "type": "structure",
+    "claim": "higher highs and higher lows",
+    "price": 49460.4,
+    "checked": false
+  },
+  {
+    "time": "2027-01-01 09:25:00",
+    "type": "resistance",
+    "claim": 49500.0,
+    "price": 49460.4,
+    "checked": false
+  },
+  {
+    "time": "2027-01-01 09:25:00",
+    "type": "support",
+    "claim": 49325.6,
+    "price": 49460.4,
+    "checked": false
   }
 ]
