@@ -1444,20 +1444,23 @@
     "type": "trend",
     "claim": "up",
     "price": 47139.8,
-    "checked": false
+    "checked": true,
+    "result": "right"
   },
   {
     "time": "2027-01-02 10:25:00",
     "type": "structure",
     "claim": "mixed",
     "price": 47139.8,
-    "checked": false
+    "checked": true,
+    "result": "skip"
   },
   {
     "time": "2027-01-02 10:25:00",
     "type": "support",
     "claim": 46884.6,
     "price": 47139.8,
-    "checked": false
+    "checked": true,
+    "result": "right"
   }
 ]
